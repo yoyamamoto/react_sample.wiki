@@ -45,3 +45,11 @@ ReactDOM.render(
 
 ## 色々
 - jsxの場合。{}内がjavascriptを記述できる。
+
+## ライフサイクルまとめ
+- https://qiita.com/kawachi/items/092bfc281f88e3a6e456
+- https://qiita.com/yukika/items/1859743921a10d7e3e6b
+- React Component ライフサイクル ひとめぐり (CodeSandbox...
+https://iktakahiro.hatenablog.com/entry/2018/05/28/123000
+- https://sbfl.net/blog/2019/02/09/react-hooks-usestate/
+
